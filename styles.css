@@ -1,0 +1,61 @@
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html, body {
+width: 100%;
+height: 100%;
+background-color: #42020d;
+color: #ffffff;
+font-family: "Times New Roman", Times, serif;
+display: flex;
+justify-content: flex-start;
+align-items: flex-start;
+padding: 2rem;
+}
+
+.wrapper {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+max-width: 600px;
+}
+
+h1 {
+font-size: 1.5rem;
+font-weight: normal;
+margin-bottom: 0.75rem;
+}
+
+p {
+font-size: 1rem;
+line-height: 1.4;
+margin-bottom: 0.75rem;
+}
+
+a {
+color: #ffffff;
+}
+
+.redacted {
+display: inline-block;
+width: 6.5em;
+height: 1em;
+background-color: #ffffff;
+vertical-align: middle;
+user-select: none;
+-webkit-user-select: none;
+pointer-events: none;
+}
+
+::selection {
+background-color: #ffffff;
+color: #42020d;
+}
+
+::-moz-selection {
+background-color: #ffffff;
+color: #42020d;
+}
